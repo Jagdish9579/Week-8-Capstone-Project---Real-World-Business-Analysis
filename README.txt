@@ -1,0 +1,1 @@
+Charts are actual outputs from the included synthetic data. Capture genuine local IDE/notebook screenshots if your instructor specifically requires them.

@@ -1,0 +1,1 @@
+Create a GitHub repository, extract this ZIP, open the folder in VS Code, then run: git init; git add .; git commit -m 'Week 8 capstone'; git branch -M main; git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git; git push -u origin main.

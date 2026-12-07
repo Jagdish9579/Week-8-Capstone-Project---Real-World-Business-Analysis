@@ -1,0 +1,1 @@
+PASS: 800 rows (500+); 3 analysis methods; 6 visualizations (5+); 80/20 train-test split; MAE/RMSE/R2; executive summary PDF; technical report PDF; presentation PPTX.
